@@ -1,0 +1,18 @@
+{
+  "config": {
+    "abort": {
+      "device_not_found": "Não foi encontrada uma única lava e seca Midea HealthGuard 38132381 / 16944 configurada.",
+      "already_configured": "Já configurado."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configurações HealthGuard",
+        "data": {
+          "max_drying_minutes": "Limite de secagem manual (minutos)"
+        }
+      }
+    }
+  }
+}
